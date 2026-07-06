@@ -5,10 +5,6 @@ Link
 const Women = () => {
   return (
     <div>Women
-
-        <div className='bg-red-500'>
-            <Link to='/' className='bottom-0'>Home</Link>
-        </div>
     </div>
   )
 }

@@ -1,5 +1,5 @@
 import React from 'react'
-import { Link } from 'react-router-dom'
+import { Link, Outlet } from 'react-router-dom'
 
 const About = () => {
   return (
@@ -9,8 +9,18 @@ const About = () => {
             <Link to='/about/men' className='text-2xl font-bold bg-amber-400 px-2 py-2 rounded'>Men's Collection</Link>
         <Link to='/about/women' className='text-2xl font-bold bg-amber-400 px-2 py-2 rounded'>Women's Collection</Link>
         </div>
-        
+        <Outlet/>
     </div>
+
+
+
+
+
+
+
+
+
+
   )
 }
 

@@ -16,9 +16,13 @@ const App = () => {
         <Routes>
         <Route path='/' element={<Home/>}></Route>
         <Route path='/contact' element={<Contact/>}></Route>
-        <Route path='/about' element={<About/>}></Route>
-        <Route path ='/about/men' element={<Men/>}></Route>
-        <Route path='/about/women' element={<Women/>}></Route>
+        <Route path='/about' element={<About/>}>
+        
+          <Route path ='men' element={<Men/>}></Route>
+        <Route path='women' element={<Women/>}></Route>
+
+        </Route>
+        
 
 
         <Route path='*' element={<NotFound/>}></Route>
