@@ -29,6 +29,7 @@ const App = () => {
 
     
     <div>
+    
       <Section1 users = {arr}/>
       <Section2/>
     </div>
